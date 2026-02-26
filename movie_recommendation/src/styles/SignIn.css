@@ -1,0 +1,64 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1a1a1a, #000000);
+    color: #e3d5d5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.signin-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(240, 110, 4, 0.94);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.signin-container h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ff6600;
+}
+
+.signin-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+}
+
+.signin-container button {
+    width: 100%;
+    padding: 12px;
+    background: #ff6600;
+    color: #faf6f6;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signin-container .signup-link {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.signin-container .signup-link a {
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+}

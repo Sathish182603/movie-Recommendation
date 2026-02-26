@@ -1,0 +1,12 @@
+/* src/index.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensure the body takes the full height of the viewport */
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+  overflow-y: auto; /* Always enable vertical scrolling */
+  background-color: aqua;
+}
+  
+  /* Optional: Load Poppins font if not already included */
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');

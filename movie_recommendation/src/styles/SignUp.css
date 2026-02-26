@@ -1,0 +1,117 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1a1a1a, #000000);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.signup-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgb(239, 116, 1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.signup-container h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ff6600;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.signup-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.signup-container input {
+    width: 100%;
+    padding: 12px;
+    margin: 0;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 16px;
+    outline: none;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-container input:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.signup-container input::placeholder {
+    color: #ddd;
+    font-style: italic;
+}
+
+.signup-container button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #ff6600, #e65c00);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.signup-container button:hover {
+    background: linear-gradient(135deg, #e65c00, #ff6600);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(255, 102, 0, 0.5);
+}
+
+.signup-container .info-text {
+    color: #fff;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.signup-container .info-text a {
+    color: #ff6600;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 5px;
+    transition: color 0.3s ease;
+}
+
+.signup-container .info-text a:hover {
+    color: #e65c00;
+    text-decoration: underline;
+}
+
+.signup-container .error-message {
+    color: #ff4d4d;
+    font-size: 14px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: none; /* Use JavaScript to show this when needed */
+}
